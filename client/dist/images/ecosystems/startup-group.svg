@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="bg10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0e5"/>
+      <stop offset="100%" stop-color="#ffd2b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg10)"/>
+  <!-- Summit peaks -->
+  <polygon points="40,218 145,105 250,218" fill="#3b3bd6" opacity="0.22"/>
+  <polygon points="150,218 270,88 380,218" fill="#d9480f" opacity="0.2"/>
+  <!-- Rocket -->
+  <g transform="translate(200,115) rotate(-32)">
+    <path d="M0-68c22 24 28 54 22 92h-44c-6-38 0-68 22-92z" fill="#1b1a2e"/>
+    <path d="M0-68c11 12 17 24 20 38h-40c3-14 9-26 20-38z" fill="#d9480f"/>
+    <circle cx="0" cy="-12" r="11" fill="#fff" stroke="#3b3bd6" stroke-width="4"/>
+    <path d="M-22 8l-16 24h16zM22 8l16 24h-16z" fill="#d9480f"/>
+    <path d="M-10 26l10 34 10-34z" fill="#ff922b"/>
+  </g>
+  <!-- Stars -->
+  <circle cx="88" cy="64" r="5" fill="#d9480f"/>
+  <circle cx="315" cy="58" r="6" fill="#3b3bd6"/>
+  <circle cx="338" cy="112" r="4" fill="#2b8a3e"/>
+</svg>

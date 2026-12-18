@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef0ff"/>
+      <stop offset="100%" stop-color="#d5d8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg2)"/>
+  <circle cx="70" cy="50" r="65" fill="#3b3bd6" opacity="0.12"/>
+  <circle cx="340" cy="195" r="75" fill="#d9480f" opacity="0.1"/>
+  <!-- Network lines -->
+  <path d="M90 155L175 85L285 110L325 55M175 85L210 175L285 110" stroke="#3b3bd6" stroke-width="3" stroke-dasharray="6 5" opacity="0.55" fill="none"/>
+  <!-- Nodes -->
+  <circle cx="90" cy="155" r="18" fill="#fff" stroke="#3b3bd6" stroke-width="4"/>
+  <circle cx="175" cy="85" r="22" fill="#3b3bd6"/>
+  <circle cx="285" cy="110" r="20" fill="#d9480f"/>
+  <circle cx="325" cy="55" r="14" fill="#2b8a3e"/>
+  <!-- Briefcase -->
+  <rect x="148" y="138" width="104" height="70" rx="14" fill="#1b1a2e"/>
+  <path d="M180 138v-12a8 8 0 0 1 8-8h24a8 8 0 0 1 8 8v12" fill="none" stroke="#1b1a2e" stroke-width="6"/>
+  <path d="M148 166h104" stroke="#d9480f" stroke-width="4"/>
+  <rect x="192" y="160" width="16" height="12" rx="3" fill="#fff"/>
+</svg>

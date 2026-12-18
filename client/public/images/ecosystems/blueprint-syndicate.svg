@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#1e2a78"/>
+  <!-- Blueprint grid -->
+  <g stroke="#fff" stroke-opacity="0.14" stroke-width="1">
+    <path d="M40 0v240M80 0v240M120 0v240M160 0v240M200 0v240M240 0v240M280 0v240M320 0v240M360 0v240"/>
+    <path d="M0 40h400M0 80h400M0 120h400M0 160h400M0 200h400"/>
+  </g>
+  <!-- Wireframe prototype -->
+  <rect x="86" y="48" width="228" height="144" rx="12" fill="none" stroke="#9a9aff" stroke-width="3" stroke-dasharray="8 5"/>
+  <rect x="108" y="70" width="84" height="58" rx="8" fill="#ff8a3d" fill-opacity="0.88"/>
+  <rect x="208" y="70" width="84" height="24" rx="6" fill="#fff" fill-opacity="0.9"/>
+  <rect x="208" y="104" width="64" height="24" rx="6" fill="#69db7c" fill-opacity="0.9"/>
+  <path d="M108 150h184M108 168h136" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <!-- Compass circle -->
+  <circle cx="308" cy="170" r="24" fill="#1b1a2e" stroke="#ff8a3d" stroke-width="3"/>
+  <path d="M308 154l8 24h-16z" fill="#ff8a3d"/>
+</svg>

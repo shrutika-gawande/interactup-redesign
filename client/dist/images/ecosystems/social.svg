@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="bg12" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edf9f0"/>
+      <stop offset="100%" stop-color="#d0f0d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg12)"/>
+  <circle cx="200" cy="115" r="76" fill="#2b8a3e" opacity="0.14"/>
+  <!-- Open book -->
+  <path d="M90 132c40-18 82-12 110 8 28-20 70-26 110-8v62c-40-16-82-10-110 8-28-18-70-24-110-8z" fill="#fff" stroke="#1b1a2e" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M200 140v62" stroke="#1b1a2e" stroke-width="3"/>
+  <!-- Sprouting plant -->
+  <path d="M200 134V76" stroke="#2b8a3e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M200 98c-26-4-38-20-38-34 22 0 38 14 38 34z" fill="#2b8a3e"/>
+  <path d="M200 84c26-4 38-20 38-34-22 0-38 14-38 34z" fill="#69db7c"/>
+  <circle cx="132" cy="76" r="10" fill="#d9480f" opacity="0.85"/>
+  <circle cx="272" cy="68" r="8" fill="#3b3bd6" opacity="0.85"/>
+</svg>

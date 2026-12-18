@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe8e0"/>
+      <stop offset="100%" stop-color="#ffc9b5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg7)"/>
+  <!-- Stage curtains -->
+  <path d="M0 0h78c-16 70-12 150 18 240H0z" fill="#a63205"/>
+  <path d="M400 0h-78c16 70 12 150-18 240h96z" fill="#a63205"/>
+  <!-- Mask 1 -->
+  <g transform="translate(118,52)">
+    <path d="M0 10h92v54c0 30-20 52-46 52S0 94 0 64V10z" fill="#fff" stroke="#1b1a2e" stroke-width="3.5"/>
+    <circle cx="28" cy="46" r="6" fill="#1b1a2e"/>
+    <circle cx="64" cy="46" r="6" fill="#1b1a2e"/>
+    <path d="M28 74c8 14 28 14 36 0" fill="none" stroke="#d9480f" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Mask 2 -->
+  <g transform="translate(196,76)">
+    <path d="M0 10h92v54c0 30-20 52-46 52S0 94 0 64V10z" fill="#1b1a2e"/>
+    <circle cx="28" cy="46" r="6" fill="#ff8a3d"/>
+    <circle cx="64" cy="46" r="6" fill="#ff8a3d"/>
+    <path d="M30 84c8-10 24-10 32 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

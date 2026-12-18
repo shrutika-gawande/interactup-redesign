@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1e6"/>
+      <stop offset="100%" stop-color="#ffd8bf"/>
+    </linearGradient>
+    <linearGradient id="ac1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9480f"/>
+      <stop offset="100%" stop-color="#a63205"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg1)"/>
+  <circle cx="330" cy="48" r="70" fill="#d9480f" opacity="0.12"/>
+  <circle cx="65" cy="200" r="65" fill="#3b3bd6" opacity="0.1"/>
+  <!-- Podium -->
+  <path d="M145 148h110l-10 72H155z" fill="#1b1a2e"/>
+  <rect x="132" y="138" width="136" height="14" rx="7" fill="url(#ac1)"/>
+  <!-- Microphone -->
+  <rect x="195" y="102" width="10" height="36" rx="5" fill="#1b1a2e"/>
+  <rect x="184" y="62" width="32" height="46" rx="16" fill="#3b3bd6"/>
+  <path d="M188 78h24M188 88h24" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Trophy -->
+  <path d="M292 92h36v20c0 12-8 20-18 20s-18-8-18-20V92z" fill="#f59f00"/>
+  <path d="M292 98h-10c0 12 4 18 10 18M328 98h10c0 12-4 18-10 18" fill="none" stroke="#f59f00" stroke-width="4" stroke-linecap="round"/>
+  <rect x="306" y="132" width="8" height="16" fill="#f59f00"/>
+  <rect x="294" y="148" width="32" height="8" rx="4" fill="#d9480f"/>
+  <!-- Academic cap -->
+  <path d="M88 92l36-16 36 16-36 16z" fill="#1b1a2e"/>
+  <path d="M102 100v18c0 6 44 6 44 0v-18" fill="#3b3bd6"/>
+  <circle cx="152" cy="112" r="4" fill="#f59f00"/>
+</svg>
